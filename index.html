@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Firebase Albums Management</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/sweetalert2@11/dist/sweetalert2.min.css">
+    <link rel="stylesheet" href="./assets/css/style.css">
+</head>
+<body>
+
+    <div class="container mt-5">
+        <div class="row justify-content-center mb-5">
+            <div class="col-md-6">
+                <div class="card shadow-sm" style="border-radius: 15px;">
+                    <div class="card-header text-white text-center" style="background: linear-gradient(45deg, #ff416c, #ff4b2b); border-top-left-radius: 15px; border-top-right-radius: 15px;">
+                        <h4 class="m-0"><i class="fa-solid fa-compact-disc fa-spin"></i> Album Form</h4>
+                    </div>
+                    <div class="card-body p-4">
+                        <form id="albumForm">
+                            <div class="form-group">
+                                <label for="title" class="font-weight-bold text-secondary">Title*</label>
+                                <input type="text" id="title" class="form-control form-control-lg" placeholder="Enter album title..." style="border-radius: 10px;" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="userId" class="font-weight-bold text-secondary">User ID*</label>
+                                <select id="userId" class="form-control form-control-lg" style="border-radius: 10px;" required>
+                                    <option value="" disabled selected>Select User ID</option>
+                                    <option value="1">User 1</option>
+                                    <option value="2">User 2</option>
+                                    <option value="3">User 3</option>
+                                    <option value="4">User 4</option>
+                                    <option value="5">User 5</option>
+                                    <option value="6">User 6</option>
+                                    <option value="7">User 7</option>
+                                    <option value="8">User 8</option>
+                                    <option value="9">User 9</option>
+                                    <option value="10">User 10</option>
+                                </select>
+                            </div>
+                            <button type="submit" id="addBtn" class="btn btn-lg btn-block text-white font-weight-bold" style="background: linear-gradient(45deg, #ff416c, #ff4b2b); border-radius: 10px;">Add Album</button>
+                            <button type="button" id="updateBtn" class="btn btn-lg btn-block btn-warning font-weight-bold d-none" style="border-radius: 10px;">Update Album</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <hr class="mb-5">
+
+        <div class="row" id="albumCardsContainer"></div>
+    </div>
+
+    <div id="loader">
+        <div class="spinner-border text-danger" role="status">
+            <span class="sr-only">Loading...</span>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/jquery@3.5.1/dist/jquery.slim.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <script src="./assets/js/app.js"></script>
+</body>
+</html>
